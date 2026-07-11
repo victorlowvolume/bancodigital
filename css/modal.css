@@ -1,0 +1,221 @@
+/* MODAL */
+#overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: none;
+    z-index: 998;
+    animation: fadeOverlay 0.25s ease;
+}
+
+#modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.94);
+    display: none;
+    background: #161616;
+    border: 0.5px solid #2a2a2a;
+    border-radius: 20px;
+    padding: 44px 40px 40px;
+    width: 540px;
+    max-width: calc(100vw - 32px);
+    z-index: 999;
+    color: white;
+    opacity: 0;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+#overlay.ativo,
+#modal.ativo {
+    display: block;
+}
+
+#modal.visivel {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+@keyframes fadeOverlay {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* FECHAR */
+.btn-fechar {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    background: rgba(255, 255, 255, 0.07);
+    border: none;
+    color: #888;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-fechar:hover {
+    background: rgba(255, 255, 255, 0.13);
+    color: white;
+    transform: none;
+}
+
+/* ABAS */
+.abas {
+    display: flex;
+    gap: 0;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 10px;
+    padding: 4px;
+    margin-bottom: 32px;
+}
+
+.btn-aba {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: #777;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: color 0.2s;
+}
+
+.btn-aba:hover {
+    transform: none;
+    color: white;
+}
+
+.btn-aba.ativo {
+    background: #2f6cff;
+    color: white;
+}
+
+/* TÍTULOS */
+.modal-titulo {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 4px;
+}
+
+.modal-subtitulo {
+    font-size: 13px;
+    color: #666;
+    margin: 0 0 28px;
+}
+
+/* CAMPOS */
+.modal-label {
+    display: block;
+    font-size: 11px;
+    color: #666;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+}
+
+.modal-input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 0.5px solid #2a2a2a;
+    border-radius: 10px;
+    padding: 12px 16px;
+    color: white;
+    font-size: 14px;
+    margin-bottom: 20px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+    font-family: 'Poppins', sans-serif;
+}
+
+.modal-input:focus {
+    border-color: #2f6cff;
+}
+
+.modal-input.com-icone {
+    padding-right: 44px;
+    margin-bottom: 0;
+}
+
+/* WRAPPER SENHA (campo + olhinho) */
+.input-senha-wrapper {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.btn-ver-senha {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #555;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+.btn-ver-senha:hover {
+    color: #aaa;
+    transform: translateY(-50%);
+}
+
+/* ÚLTIMO CAMPO DE SENHA (sem margin-bottom extra antes do submit) */
+.input-senha-wrapper.ultimo {
+    margin-bottom: 28px;
+}
+
+/* BOTÃO PRINCIPAL */
+.btn-submit {
+    width: 100%;
+    background: #2f6cff;
+    border: none;
+    color: white;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    letter-spacing: 0.01em;
+    transition: background 0.2s;
+}
+
+.btn-submit:hover {
+    background: #4a7fff;
+    transform: none;
+}
+
+/* ANIMAÇÃO DA TROCA DE ABA */
+.painel {
+    animation: entrarPainel 1.0s ease both;
+}
+
+@keyframes entrarPainel {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

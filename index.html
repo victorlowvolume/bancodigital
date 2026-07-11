@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SlowBank</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/modal.css">
+    <link rel="stylesheet" href="css/main.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <header class="homepage">
+
+        <!-- NAVBAR -->
+        <!-- NAVBAR -->
+        <!-- NAVBAR -->
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <span class="s">S</span><span class="b">B</span>
+            </div>
+
+            <ul class="menu">
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Ajuda e Segurança</a></li>
+            </ul>
+
+            <!-- MODAL -->
+            <!-- MODAL -->
+            <!-- MODAL -->
+
+            <div class="botoes">
+                <button onclick="abrirModal()" class="btn-conta">Abrir minha conta</button>
+                <button onclick="abrirModal()" class="btn-login">Acessar minha conta</button>
+
+                <div id="overlay"></div>
+
+                <div id="modal">
+
+                    <button class="btn-fechar" onclick="fecharModal()">✕</button>
+
+                    <div class="abas">
+                        <button class="btn-aba ativo" onclick="trocarAba('login', this)">Entrar</button>
+                        <button class="btn-aba" onclick="trocarAba('cadastro', this)">Abrir conta</button>
+                    </div>
+
+                    <!-- PAINEL LOGIN -->
+                    <div id="painel-login" class="painel">
+                        <h2 class="modal-titulo">Bem-vindo de volta</h2>
+                        <p class="modal-subtitulo">Faça login para continuar</p>
+
+                        <label class="modal-label">E-mail</label>
+                        <input class="modal-input" type="email" placeholder="seu@email.com" />
+
+                        <label class="modal-label">Senha</label>
+                        <input class="modal-input" type="password" placeholder="••••••••" />
+
+                        <button class="btn-submit">Entrar na minha conta</button>
+                    </div>
+
+                    <!-- PAINEL CADASTRO -->
+                    <div id="painel-cadastro" class="painel" style="display: none;">
+                        <h2 class="modal-titulo">Abrir minha conta</h2>
+                        <p class="modal-subtitulo">Rápido e gratuito</p>
+
+                        <label class="modal-label">Nome completo</label>
+                        <input class="modal-input" type="text" placeholder="Seu nome" />
+
+                        <label class="modal-label">E-mail</label>
+                        <input class="modal-input" type="email" placeholder="seu@email.com" />
+
+                        <label class="modal-label">Senha</label>
+                        <input class="modal-input" type="password" placeholder="Mínimo 8 caracteres" />
+
+                        <label class="modal-label">Repetir senha</label>
+                        <input class="modal-input" type="password" placeholder="Mesma senha anterior" />
+
+                        <button class="btn-submit">Criar minha conta</button>
+                    </div>
+
+                </div>
+            </div>
+
+        </nav>
+
+        <!-- MAIN -->
+        <!-- MAIN -->
+        <!-- MAIN -->
+
+        <div class="main-content">
+            <h1 id="title">SLOW <span id="blue">BANK</span></h1>
+
+            <div class="linha"></div>
+
+            <p>
+                AQUI, SEU DINHEIRO CRESCE NO <span id="gray">RITMO CERTO</span>, <br>COM SEGURANÇA E ESTABILIDADE.
+            </p>
+
+            <button class="abraconta" onclick="abrirModal()">Abra sua conta</button>
+
+        </div>
+
+    </header>
+
+    <!-- SEÇAO CARTAO -->
+    <!-- SEÇAO CARTAO -->
+    <!-- SEÇAO CARTAO -->
+
+    <section class="card-section">
+
+        <div class="card-header">
+            <h2>Peça já seu cartão!</h2>
+            <p>Cartão totalmente customizável</p>
+        </div>
+
+        <div class="card-content">
+
+            <div class="card-left">
+
+                <img class="bgcartao" src="/img/bgcartao.jpg" alt="">
+                <img class="cartao" src="/img/cartao.png" alt="">
+
+            </div>
+
+            <div class="card-text">
+
+                <p>
+                    Escolha cor, estilo, nome, detalhes e ate a textura.
+                </p>
+
+                <p>
+                    Seu cartão, sua identidade - exclusividade que nenhum outro banco oferece desse jeito.
+                </p>
+
+                <p>
+                    Se não quiser customizar, temos várias opções, pré-definições para você escolher.
+                </p>
+
+                <button class="garanta" onclick="abrirModal()">Garanta já o seu cartão</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- POR QUE NOS ESCOLHER -->
+    <!-- POR QUE NOS ESCOLHER -->
+    <!-- POR QUE NOS ESCOLHER -->
+
+    <section class="why">
+        <h2>Por que escolher o SlowBank? E não <br>
+            qualquer outro banco digital?</h2>
+        <p class="descricao">Porque aqui você não é só mais um correntista - você constrói a sua experiência do seu
+            jeito, com segurança, estabilidade e um rendimento real que faz diferença: 110% do CDI ao mês, direto na
+            conta, sem complicação.</p>
+
+        <div class="features">
+            <div class="feature">1. Cartão totalmente customizável</div>
+            <div class="feature">2. Conta que rende 110% do CDI</div>
+            <div class="feature">3. Cartão com milhas</div>
+            <div class="feature">4. Segurança forte</div>
+            <div class="feature">5. Aplicativo simples</div>
+            <div class="feature">6. Suporte eficiente</div>
+        </div>
+
+        <p class="end">Seu cartão. Seu ritmo. Seu banco.</p>
+    </section>
+
+    <!-- PARCERIAS -->
+    <!-- PARCERIAS -->
+    <!-- PARCERIAS -->
+
+
+    <section class="partners">
+
+        <h2>Parcerias</h2>
+
+        <div class="partners-grid">
+
+            <div class="partner">
+                <img src="/img/ifood.jpg" class="logo-parceiro">
+
+                <h3>SlowHelp</h3>
+
+                <p>
+                    Na doação de 1 cesta básica, garanta 15% de desconto
+                    em pedidos acima de 60R$ no ifood.
+                </p>
+            </div>
+
+
+            <div class="partner">
+                <img src="/img/renner.jpg" class="logo-parceiro">
+
+                <h3>SlowRewards</h3>
+
+                <p>
+                    Depois de um certo tempo usando nosso banco,
+                    você ganha acesso a sorteios e descontos
+                    exclusivos nas lojas da Renner.
+                </p>
+            </div>
+
+
+            <div class="partner">
+                <img src="/img/latam.jpg" class="logo-parceiro">
+
+                <h3>SlowTravel</h3>
+
+                <p>
+                    Nosso banco é parceiro oficial da LATAM,
+                    ou seja, você ganha benefícios no aplicativo
+                    e maior chance de bônus de milhas.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MILHAS -->
+    <!-- MILHAS -->
+    <!-- MILHAS -->
+
+    <section class="milhas">
+
+        <div class="milhas-overlay">
+
+            <h2>Programa de milhas</h2>
+
+            <p class="milhas-desc">
+                Entenda mais sobre o nosso programa de milhas, o SlowPoints e os requisitos para ativar no seu cartão.
+            </p>
+
+            <p class="milhas-sub">
+                Realize seu sonho de viajar para o local que deseja!
+            </p>
+
+            <div class="milhas-grid">
+
+                <div class="milhas-box">
+                    <h3>• Primeiro você ativa o nosso plano SlowPointsPlan</h3>
+
+                    <p>No plano básico, pagando 10 reais por mês, você ganha 0,50 pontos por real gasto no cartão.</p>
+
+                    <p>Já no plano premium, pagando 30 reais por mês, você ganha 1,75 pontos por real gasto no cartão.
+                    </p>
+                </div>
+
+                <div class="milhas-box">
+                    <h3>• Gastou no cartão = ganha pontos automaticamente</h3>
+
+                    <p>Quando acumular certa quantia de SlowPoints, você deverá acessar nosso aplicativo, ir até o menu
+                        e encontrar a opção Trade SlowPoints.</p>
+
+                    <p>Lá nós iremos te orientar caso deseje trocar seus pontos por milhas.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SISTEMA DE NIVEIS -->
+    <!-- SISTEMA DE NIVEIS -->
+    <!-- SISTEMA DE NIVEIS -->
+
+
+    <section class="elevate">
+
+        <h2>SlowBank <span>Elevate</span></h2>
+
+        <div class="linharoxa"></div>
+
+        <p class="elevate-sub">
+            O sistema de evolução e benefícios do SlowBank
+        </p>
+
+        <p class="elevate-desc">
+            Um programa de níveis onde o cliente evolui conforme usa o banco, ganha pontos, sobe de tier e desbloqueia
+            descontos,
+            cupons, vantagens, benefícios premium e até impacto social.
+        </p>
+
+
+        <div class="elevate-grid">
+
+            <div>
+                <p>
+                    Nosso sistema de upgrade funciona baseado em pontos, onde a cada 1 real gasto é igual a 1 ponto de
+                    honra (PH).
+                </p>
+
+                <p>
+                    Os pontos de honra são as moedas do nosso sistema de upgrade, usadas para trocar em descontos e
+                    benefícios exclusivos em certas lojas.
+                </p>
+            </div>
+
+            <div>
+                <p>Além disso, temos objetivos que, ao cumpri-los, você receberá pontos extras.</p>
+
+                <ul>
+                    <li>+50 PH por mês ativo na conta.</li>
+                    <li>+10 PH por boleto pago / PIX enviado.</li>
+                    <li>+25 PH por investimento ≥ R$100.</li>
+                    <li>Missões e campanhas dão bônus.</li>
+                    <li>+500 PH por indicar 3 amigos.</li>
+                </ul>
+            </div>
+
+        </div>
+
+
+        <div class="elevate-cards">
+
+            <div class="card">
+                <img src="/img/levelup.png" class="icon_elevate">
+                <h3>Níveis</h3>
+
+                <p>
+                    Escudeiro (Nv. 1)<br>
+                    Cavaleiro Errante (Nv. 2)<br>
+                    Cavaleiro Real (Nv. 3)<br>
+                    Cavaleiro Supremo (Nv. 4)
+                </p>
+            </div>
+
+
+            <div class="card">
+                <img src="/img/missoes.png" class="icon_elevate">
+                <h3>Missões</h3>
+
+                <p>
+                    Missões são concedidas de tempos em tempos, podendo variar entre descontos menores, maiores e etc.
+                </p>
+            </div>
+
+
+            <div class="card">
+                <img src="/img/baus.png" class="icon_elevate">
+                <h3>Baús</h3>
+
+                <p>
+                    Baús são presentes dados 1 vez na semana para usuários ativos que movimentam dinheiro diariamente.
+                </p>
+            </div>
+
+        </div>
+
+        <button class="participar" onclick="abrirModal()">Quero participar agora!</button>
+
+        <!-- COLOCAR A ULTIMA PARTE DO DESIGN AQUI -->
+
+    </section>
+
+    <div class="linhasep"></div>
+
+
+    <section class="faq">
+
+        <div class="faq-container">
+
+            <!-- LADO ESQUERDO -->
+            <div class="faq-title">
+                <h2>Perguntas frequentes</h2>
+            </div>
+
+
+            <!-- LADO DIREITO -->
+            <div class="faq-questions">
+
+                <div class="faq-item">
+                    <h3>Abrir uma conta tem custo?</h3>
+                    <p>
+                        Não. A abertura de conta é totalmente gratuita e sem tarifas escondidas.
+                    </p>
+                </div>
+
+
+                <div class="faq-item">
+                    <h3>Quais taxas o banco cobra?</h3>
+                    <p>
+                        A conta é gratuita. Serviços como PIX, manutenção de conta e cartão
+                        não possuem taxas. Tarifas só se aplicam a serviços específicos,
+                        como saque ou emissão de 2ª via de cartão.
+                    </p>
+                </div>
+
+
+                <div class="faq-item">
+                    <h3>O banco possui rendimento automático?</h3>
+                    <p>
+                        Sim. O seu saldo rende automaticamente 110% do CDI, com liquidez diária.
+                    </p>
+
+                    <p>
+                        Esse rendimento é superior ao da poupança e ocorre de forma totalmente
+                        automática seguindo a política interna de investimentos do banco —
+                        sem que você precise realizar qualquer aplicação manual.
+                    </p>
+                </div>
+
+
+                <div class="faq-item">
+                    <h3>Preciso comprovar renda para abrir a conta?</h3>
+                    <p>
+                        Não. Basta ser maior de 18 anos (ou menor legal assistido) e apresentar
+                        seus documentos pessoais para verificação.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- COLUNA 1 -->
+            <div class="footer-col">
+
+                <h2 class="logo">Slow<span>Bank</span></h2>
+
+                <p class="slogan">
+                    Seu dinheiro no ritmo certo,
+                    crescendo com segurança.
+                </p>
+
+                <h4>Informações Legais</h4>
+
+                <ul>
+                    <li><a href="">Termos de uso</a></li>
+                    <li><a href="">Contato / Suporte 24h</a></li>
+                    <li><a href="">Sobre</a></li>
+                </ul>
+
+
+                <p class="social-text">
+                    Conheça nossas redes sociais e fique por dentro de todas as novidades!
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="https://wa.me/" target="_blank" class="whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://instagram.com/" target="_blank" class="instagram"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="https://facebook.com/" target="_blank" class="facebook"><i
+                            class="fa-brands fa-facebook"></i></a>
+
+                </div>
+
+            </div>
+
+
+            <!-- COLUNA 2 -->
+            <div class="footer-col">
+
+                <h4>Produtos</h4>
+
+                <ul>
+                    <li><a href="">Conta digital</a></li>
+                    <li><a href="">Cartões</a></li>
+                    <li><a href="">Empréstimos</a></li>
+                    <li><a href="">Seguros</a></li>
+                    <li><a href="">Sobre investimentos</a></li>
+                </ul>
+
+                <h4>Extras / Serviços</h4>
+
+                <ul>
+                    <li><a href="">Venha trabalhar conosco</a></li>
+                    <li><a href="">Perguntas Frequentes</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- COLUNA 3 -->
+            <div class="footer-col">
+
+                <h4>Segurança</h4>
+
+                <ul>
+                    <li><a href="">Selos de segurança</a></li>
+                    <li><a href="">Certificados</a></li>
+                    <li><a href="">Alertas contra golpes</a></li>
+                </ul>
+
+                <h4>Institucional</h4>
+
+                <ul>
+                    <li><a href="">Aplicativo</a></li>
+                    <li><a href="">Canal de denúncias</a></li>
+                    <li><a href="">Sobre</a></li>
+                    <li><a href="">Ouvidoria</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- PARTE FINAL DO FOOTER -->
+
+        <div class="footer-bottom">
+
+            <p>Endereço da sede (CEP 00000000 Rua 0)</p>
+
+            <p>CNPJ: 00.000.000/0001-00</p>
+
+            <p>© 2026 Copyright - SlowBank Todos os direitos reservados</p>
+            <!-- ADICIONAR INFORMA;OES DEPOIS -->
+
+        </div>
+
+    </footer>
+
+    <script src="javascript/script.js"></script>
+    <!-- script -->
+
+</body>
+
+</html>

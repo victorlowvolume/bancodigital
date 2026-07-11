@@ -1,0 +1,106 @@
+/* NAVBAR */
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 50px;
+    width: 100%;
+
+    gap: 60px;
+
+    background: #111116;
+}
+
+nav span {
+    color: #3b82f6;
+}
+
+/* LOGO */
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    margin-right: 40px;
+    font-family: beautifully, sans-serif;
+}
+
+.logo .s {
+    color: white;
+}
+
+.logo .b {
+    color: #2f6cff;
+}
+
+/* MENU */
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    margin-left: auto;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #cfcfcf;
+    font-size: 15px;
+}
+
+.menu a:hover {
+    color: white;
+}
+
+/* BOTÕES */
+
+.botoes {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-conta {
+    background: transparent;
+    border: 1px solid #2f6cff;
+    color: white;
+    padding: 12px 32px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.btn-login {
+    background: #2f6cff;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.btn-fechar {
+    background: transparent;
+    border: none;
+    color: #aaa;
+    font-size: 20px;
+    padding: 0;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    cursor: pointer;
+}
+
+.btn-fechar:hover {
+    color: white;
+    transform: none; /* cancela o scale do hover global */
+}
+
+.abraconta {
+    background-color: #111116;
+    border: 3px solid #111116;
+    border-radius: 40px;
+}

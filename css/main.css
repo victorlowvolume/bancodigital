@@ -1,0 +1,47 @@
+/* main */
+
+.homepage {
+
+    height: 80vh;
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),
+        url("/img/bgtitle.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+
+.main-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    font-weight: bold;
+}
+
+.main-content span#blue {
+    color: #27408B;
+}
+
+.main-content span#gray {
+    color: #111;
+}
+
+.main-content p {
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    font-weight: bold;
+}
+
+.garanta {
+    background: #111116;
+    border: 1px solid #444;
+}

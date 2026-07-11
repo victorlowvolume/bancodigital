@@ -1,0 +1,604 @@
+/* LINHA */
+
+.linha {
+    width: 60px;
+    height: 1px;
+    background: #000;
+    margin: 20px auto;
+}
+
+/* ======================== */
+/* SEÇÃO CARTÃO */
+/* ======================== */
+
+.card-section {
+
+    padding: 120px 10%;
+    background: #121217;
+
+}
+
+/* TITULO */
+
+.card-header {
+
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: -50px;
+    font-weight: lighter;
+    font-size: 22px;
+}
+
+.card-header p {
+    margin-top: 8px;
+    font-size: 18px;
+}
+
+/* CONTEÚDO */
+
+.card-content {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+
+}
+
+/* LADO ESQUERDO (IMAGEM) */
+
+.card-left {
+    position: relative;
+    width: 550px;
+}
+
+.bgcartao {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* CARTÃO FLUTUANDO */
+
+.cartao {
+    position: absolute;
+
+    width: 320px;
+
+    top: 50%;
+    left: 50%;
+
+    opacity: 0;
+
+    transform: translate(-50%, -50%) translateY(80px) scale(0.9) rotate(-10deg);
+
+    transition: 1.2s ease;
+}
+
+.cartao.show {
+    opacity: 1;
+
+    transform: translate(-50%, -50%) translateY(0) scale(1) rotate(0deg);
+}
+
+
+/* TEXTO */
+
+.card-text {
+
+    max-width: 520px;
+    justify-content: flex-end;
+
+}
+
+.card-text h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.card-text p {
+
+    color: #cfcfcf;
+    font-size: 20px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+
+}
+
+/* WHY */
+
+.why {
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url("/img/bgwhynot.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+
+    padding: 100px 10%;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.why h2 {
+    margin-bottom: 40px;
+    padding-bottom: 10px;
+}
+
+.why .end {
+    margin-top: 100px;
+}
+
+.descricao {
+    max-width: 1000px;
+    margin: auto;
+    font-size: 20px;
+}
+
+.features {
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 100px;
+    padding-top: 40px;
+
+    max-width: 900px;
+    margin: 50px auto;
+
+    text-align: center;
+
+}
+
+
+.feature {
+    max-width: 220px;
+    text-align: center;
+}
+
+.fim {
+    margin-bottom: 20px;
+}
+
+/* PARCERIAS */
+
+.partners {
+    background: #111116;
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.partners-grid {
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 160px;
+
+    max-width: 1100px;
+    margin: 60px auto;
+
+}
+
+.logo-parceiro {
+    width: 190px;
+    height: 130px;
+    background: #1a1a1a;
+    border-radius: 10px;
+    padding: 10px;
+
+    margin-bottom: 40px;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-parceiro img {
+    max-width: 60%;
+    max-height: 60%;
+    object-fit: contain;
+}
+
+.partners h2 {
+    font-size: 40px;
+    margin-bottom: 70px;
+}
+
+.partner h3 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.partner p {
+    color: #cfcfcf;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* MILHAS */
+
+.milhas {
+    background-image: url("/img/bgprogramamilhas.jpeg");
+    ;
+    background-size: cover;
+    background-position: center;
+
+}
+
+.milhas-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 200px 10%;
+    /* padding aumenta a area total de uma secao, o tamanho dela */
+    text-align: center;
+}
+
+.milhas h2 {
+    font-size: 42px;
+    margin-bottom: 40px;
+    margin-top: -100px;
+}
+
+.milhas-desc {
+    max-width: 700px;
+    margin: 0 auto 10px auto;
+}
+
+.milhas-sub {
+    margin-bottom: 80px;
+}
+
+.milhas-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    text-align: left;
+}
+
+.milhas-box h3 {
+    margin-bottom: 20px;
+}
+
+.milhas-box p {
+    margin-bottom: 15px;
+}
+
+/* ELEVATE */
+
+.elevate {
+    background: #0f0f0f;
+    padding: 120px 10%;
+    text-align: center;
+}
+
+.elevate h2 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.elevate h2 span {
+    color: #7a3cff;
+}
+
+.elevate-sub {
+    margin-bottom: 25px;
+    opacity: 0.8;
+}
+
+.elevate-desc {
+    max-width: 800px;
+    margin: 0 auto 60px auto;
+}
+
+
+.elevate-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    text-align: left;
+    margin-bottom: 80px;
+}
+
+.elevate-grid p {
+    margin-bottom: 15px;
+}
+
+
+.elevate-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+}
+
+.card {
+    background: #151515;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.icon_elevate {
+    width: 190px;
+    height: 120px;
+
+    border-radius: 20px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.participar {
+    display: block;
+    margin: 80px auto;
+    margin-bottom: -40px;
+    padding: 25px 60px;
+}
+
+
+.linharoxa {
+    width: 80px;
+    height: 1px;
+    background: #8A2BE2;
+    margin: 20px auto;
+}
+
+.linhasep {
+    height: 1px;
+    width: 100%;
+    background: #cfcfcf;
+}
+
+
+/* FAQ */
+
+/* seção principal */
+.faq {
+
+    background: #0f0f0f;
+    /* fundo escuro igual ao resto do site */
+
+    padding: 120px 10%;
+    /* cria espaço interno na seção 
+    120px cima/baixo
+    10% laterais */
+
+}
+
+
+
+/* container que divide a seção em duas partes */
+.faq-container {
+
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    /* cria duas colunas
+    esquerda menor (título)
+    direita maior (perguntas) */
+
+    gap: 100px;
+    /* espaço entre as duas colunas */
+
+}
+
+
+
+/* título da seção */
+.faq-title h2 {
+
+    font-size: 42px;
+    /* tamanho grande do título */
+
+    border-bottom: 2px solid #444;
+    /* cria aquela linha abaixo do título */
+
+    padding-bottom: 20px;
+    /* espaço entre o texto e a linha */
+
+}
+
+
+
+/* container das perguntas */
+.faq-questions {
+
+    display: flex;
+    flex-direction: column;
+    /* empilha as perguntas verticalmente */
+
+    gap: 40px;
+    /* espaço entre cada pergunta */
+
+}
+
+
+
+/* cada bloco de pergunta */
+.faq-item h3 {
+
+    font-size: 18px;
+    margin-bottom: 10px;
+    /* distância entre pergunta e resposta */
+
+}
+
+
+
+/* texto da resposta */
+.faq-item p {
+
+    opacity: 0.8;
+    /* deixa o texto um pouco mais suave */
+
+    line-height: 1.6;
+    /* melhora a leitura aumentando espaço entre linhas */
+
+}
+
+/* FOOTER */
+
+/* seção geral do footer */
+.footer {
+
+    background: #2a2a2a;
+    /* fundo cinza escuro */
+
+    padding: 80px 10% 20px;
+    /* espaço interno do footer */
+
+    color: #ddd;
+    /* cor do texto */
+
+}
+
+
+/* container que organiza as colunas */
+.footer-container {
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr 1fr;
+    /* primeira coluna maior
+   outras duas menores */
+
+    gap: 80px;
+
+}
+
+
+/* logo */
+.logo {
+
+    font-size: 28px;
+    margin-bottom: 10px;
+
+}
+
+
+/* parte azul do logo */
+.logo span {
+
+    color: #2a7cff;
+
+}
+
+
+/* slogan */
+.slogan {
+
+    margin-bottom: 30px;
+
+    opacity: 0.8;
+
+}
+
+
+/* títulos das colunas */
+.footer-col h4 {
+
+    margin-top: 20px;
+
+    margin-bottom: 10px;
+
+    font-size: 16px;
+
+}
+
+
+/* lista */
+.footer-col ul {
+
+    padding: 10px;
+
+}
+
+
+/* itens da lista */
+.footer-col li {
+
+    margin-bottom: 8px;
+
+    opacity: 0.8;
+
+}
+
+.footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.footer li:hover {
+
+    color: white;
+    cursor: pointer;
+
+}
+
+
+/* texto das redes sociais */
+.social-text {
+
+    margin-top: 25px;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* icones das redes sociais */
+.social-icons {
+
+    display: flex;
+
+    gap: 20px;
+
+    padding: 10px;
+
+    margin-top: 20px;
+
+}
+
+
+/* tamanho dos icones */
+.social-icons i {
+
+    width: 40px;
+    font-size: 25px;
+
+    cursor: pointer;
+
+}
+
+
+/* parte final do footer */
+.footer-bottom {
+
+    margin-top: 50px;
+
+    border-top: 1px solid #444;
+    /* linha separadora */
+
+    padding-top: 30px;
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.7;
+
+}
+
+.whatsapp i {
+    color: #25D366;
+}
+
+.instagram i {
+    color: #E1306C;
+}
+
+.facebook i {
+    color: #1877F2;
+}
+
+.footer-bottom p {
+    margin-top: 10px;
+    font-weight: bold
+}

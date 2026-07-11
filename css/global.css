@@ -1,0 +1,38 @@
+@font-face {
+    font-family: "Garet-Book";
+    src: url("fonts/Garet-Book.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "beautifully";
+    src: url("fonts/fonnts.com-bdsans-bold.otf") format("opentype");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Garet-Book, sans-serif;
+}
+
+body {
+    background: #111116;
+    color: white;
+}
+
+/* BOTÕES */
+
+button {
+    padding: 20px 40px;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
